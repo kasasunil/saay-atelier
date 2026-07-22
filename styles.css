@@ -317,9 +317,10 @@ textarea {
 
 .stat-card .stat-number {
   color: var(--deep-ink);
-  font-size: 4.2rem;
+  font-size: clamp(3rem, 12vw, 4.2rem);
   letter-spacing: 0;
   text-transform: none;
+  overflow-wrap: normal;
 }
 
 .stat-card .stat-label {
@@ -809,8 +810,9 @@ textarea {
 
   .stat-card {
     right: 0;
-    width: 150px;
+    width: min(150px, 42vw);
     min-height: 124px;
+    padding: 18px;
   }
 
   .stat-number {
